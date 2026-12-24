@@ -1,3 +1,4 @@
+
 export const categories = [
   "All",
   "Electronics",
@@ -12,7 +13,7 @@ export const products = [
     price: 4999,
     category: "Electronics",
     rating: 4.8,
-    image: "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=600",
+    image: "/images/products/product-1.jpg",
   },
   {
     id: 2,
@@ -20,7 +21,7 @@ export const products = [
     price: 6499,
     category: "Fashion",
     rating: 4.7,
-    image: "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=600",
+    image: "/images/products/product-2.jpg",
   },
   {
     id: 3,
@@ -28,7 +29,7 @@ export const products = [
     price: 8999,
     category: "Fashion",
     rating: 4.9,
-    image: "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=600",
+    image: "/images/products/product-3.jpg",
   },
   {
     id: 4,
@@ -36,7 +37,7 @@ export const products = [
     price: 7499,
     category: "Fashion",
     rating: 4.6,
-    image: "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=600",
+    image: "/images/products/product-4.jpg",
   },
   {
     id: 5,
@@ -44,7 +45,7 @@ export const products = [
     price: 2499,
     category: "Fashion",
     rating: 4.5,
-    image: "https://images.unsplash.com/photo-1572635196237-14b3f281503f?w=600",
+    image: "/images/products/product-5.jpg",
   },
   {
     id: 6,
@@ -52,7 +53,7 @@ export const products = [
     price: 5999,
     category: "Electronics",
     rating: 4.8,
-    image: "https://images.unsplash.com/photo-1587829741301-dc798b83add3?w=600",
+    image: "/images/products/product-6.jpg",
   },
   {
     id: 7,
@@ -60,7 +61,7 @@ export const products = [
     price: 14999,
     category: "Home",
     rating: 4.7,
-    image: "https://images.unsplash.com/photo-1592078615290-033ee584e267?w=600",
+    image: "/images/products/product-7.jpg",
   },
   {
     id: 8,
@@ -68,7 +69,7 @@ export const products = [
     price: 3499,
     category: "Home",
     rating: 4.4,
-    image: "https://images.unsplash.com/photo-1507473885765-e6ed057f782c?w=600",
+    image: "/images/products/product-8.jpg",
   },
   {
     id: 9,
@@ -76,7 +77,7 @@ export const products = [
     price: 4299,
     category: "Fashion",
     rating: 4.6,
-    image: "https://images.unsplash.com/photo-1541643600914-78b084683601?w=600",
+    image: "/images/products/product-9.jpg",
   },
   {
     id: 10,
@@ -84,7 +85,7 @@ export const products = [
     price: 1999,
     category: "Fashion",
     rating: 4.5,
-    image: "https://images.unsplash.com/photo-1627123424574-724758594e93?w=600",
+    image: "/images/products/product-10.jpg",
   },
   {
     id: 11,
@@ -92,7 +93,7 @@ export const products = [
     price: 5499,
     category: "Electronics",
     rating: 4.7,
-    image: "https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?w=600",
+    image: "/images/products/product-11.jpg",
   },
   {
     id: 12,
@@ -100,6 +101,6 @@ export const products = [
     price: 2999,
     category: "Electronics",
     rating: 4.6,
-    image: "https://images.unsplash.com/photo-1527864550417-7fd91fc51a46?w=600",
+    image: "/images/products/product-12.jpg",
   },
 ];
